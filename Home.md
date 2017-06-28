@@ -40,6 +40,8 @@ The handler for the event
         }));
     }
 
+If you need more help take a look to section [Enhanchements for your consumer](https://github.com/grappachu/interop.rabbitmq/wiki/Enhancements-for-your-consumer) 
+
 ---------------------------------
 
 ## Send a message with your publisher
@@ -66,5 +68,8 @@ Now you can setup your publisher
 and send all messages you want by calling
 
     _publisher.Publish(msg);
+
+
+If you need more help take a look to section [Enhanchements for your publisher](https://github.com/grappachu/interop.rabbitmq/wiki/Enhancements-for-your-publisher) 
 
 ---------------------------------
